@@ -9,6 +9,9 @@
 <body>
   <main class="cv">
     <div class="cv-top-bar">
+      <button id="pdf-download" class="btn-pdf" type="button" aria-label="Descargar CV en PDF">
+        📄 Descargar PDF
+      </button>
       <button id="theme-toggle" class="btn-theme" type="button" aria-label="Cambiar modo oscuro/claro">
         🌙 Modo oscuro
       </button>
@@ -35,13 +38,41 @@
     </header>
 
     <section class="cv-section">
-      <h2>Formación</h2>
-      <ul>
-        <li>
-          <strong>Grado en Ingeniería Informática</strong> Universidad Pública
-          de Navarra (UPNA)
-        </li>
-      </ul>
+      <h2>Formación y Trayectoria</h2>
+      <div class="timeline">
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot">🎓</div>
+          <div class="timeline-content">
+            <span class="timeline-date">2023 — Presente</span>
+            <h3>Grado en Ingeniería Informática</h3>
+            <p>Universidad Pública de Navarra (UPNA). Especialización en desarrollo de software y sistemas inteligentes.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot">💻</div>
+          <div class="timeline-content">
+            <span class="timeline-date">2024</span>
+            <h3>Hackathon NavarTech</h3>
+            <p>Participación en hackathon de 48h desarrollando una app de movilidad urbana sostenible.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot">📜</div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025</span>
+            <h3>Certificación Git & GitHub</h3>
+            <p>Curso avanzado de control de versiones, ramas, integración continua y colaboración en equipos.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot">🚀</div>
+          <div class="timeline-content">
+            <span class="timeline-date">2026</span>
+            <h3>Prácticas en Empresa</h3>
+            <p>Desarrollo full-stack en entorno profesional con metodologías ágiles y despliegue en la nube.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="cv-section">
@@ -139,6 +170,33 @@
             <span class="tag">JavaScript</span>
           </div>
         </article>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Terminal Interactivo</h2>
+      <p class="terminal-hint">Escribe <code>help</code> para ver los comandos disponibles</p>
+      <div class="terminal">
+        <div class="terminal-header">
+          <span class="terminal-dot red"></span>
+          <span class="terminal-dot yellow"></span>
+          <span class="terminal-dot green"></span>
+          <span class="terminal-title">nicolas@cv ~ $</span>
+        </div>
+        <div class="terminal-body" id="terminal-output">
+          <div class="terminal-line">
+            <span class="terminal-prompt">visitor@nicolas-cv:~$</span>
+            <span class="terminal-text">Bienvenido al CV interactivo de Nicolás 👋</span>
+          </div>
+          <div class="terminal-line">
+            <span class="terminal-prompt">visitor@nicolas-cv:~$</span>
+            <span class="terminal-text">Escribe "help" para comenzar...</span>
+          </div>
+        </div>
+        <div class="terminal-input-row">
+          <span class="terminal-prompt">visitor@nicolas-cv:~$</span>
+          <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false" placeholder="Escribe un comando...">
+        </div>
       </div>
     </section>
 
