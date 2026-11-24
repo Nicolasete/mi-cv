@@ -46,12 +46,105 @@
 
     <section class="cv-section">
       <h2>Habilidades</h2>
-      <ul>
-        <li>HTML y CSS</li>
-        <li>Git (control de versiones)</li>
-        <li>Programación (añade las tuyas)</li>
-      </ul>
+      <div class="skills-grid">
+        <div class="skill" data-level="90">
+          <div class="skill-info">
+            <span class="skill-name">HTML y CSS</span>
+            <span class="skill-pct">90%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill" data-level="75">
+          <div class="skill-info">
+            <span class="skill-name">Git</span>
+            <span class="skill-pct">75%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill" data-level="70">
+          <div class="skill-info">
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill" data-level="60">
+          <div class="skill-info">
+            <span class="skill-name">Python</span>
+            <span class="skill-pct">60%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill" data-level="50">
+          <div class="skill-info">
+            <span class="skill-name">Java</span>
+            <span class="skill-pct">50%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill" data-level="40">
+          <div class="skill-info">
+            <span class="skill-name">Bases de datos</span>
+            <span class="skill-pct">40%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+      </div>
     </section>
+
+    <section class="cv-section">
+      <h2>Proyectos</h2>
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+        <button class="filter-btn" data-filter="java">Java</button>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card" data-tags="web">
+          <div class="project-icon">🌐</div>
+          <h3>CV Personal</h3>
+          <p>Página web personal con modo oscuro, barras de habilidades animadas y diseño responsive.</p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </article>
+        <article class="project-card" data-tags="python">
+          <div class="project-icon">🤖</div>
+          <h3>Chatbot CLI</h3>
+          <p>Bot conversacional por terminal usando procesamiento de lenguaje natural básico.</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">NLP</span>
+          </div>
+        </article>
+        <article class="project-card" data-tags="java">
+          <div class="project-icon">🎮</div>
+          <h3>Juego de Plataformas</h3>
+          <p>Videojuego 2D con niveles progresivos, enemigos y sistema de puntuación.</p>
+          <div class="project-tags">
+            <span class="tag">Java</span>
+            <span class="tag">Swing</span>
+          </div>
+        </article>
+        <article class="project-card" data-tags="web python">
+          <div class="project-icon">📊</div>
+          <h3>Dashboard de Datos</h3>
+          <p>Panel interactivo para visualizar estadísticas con gráficos dinámicos en tiempo real.</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="cv-footer">
+      <p>Hecho con ❤️ y mucho <code>git commit</code></p>
+    </footer>
   </main>
   <script src="js/main.js"></script>
 </body>

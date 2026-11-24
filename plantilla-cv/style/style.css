@@ -7,10 +7,20 @@
   --text-muted: #555555;
   --primary: #007854;
   --primary-dark: #005a3c;
+  --primary-light: #e0f5ed;
   --border-color: #e0e0e0;
   --card-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
   --btn-theme-bg: #e9ecef;
   --btn-theme-color: #212529;
+  --project-bg: #f8faf9;
+  --project-hover-shadow: 0 8px 30px rgba(0, 120, 84, 0.15);
+  --tag-bg: #e0f5ed;
+  --tag-color: #005a3c;
+  --skill-bar-bg: #e9ecef;
+  --filter-bg: transparent;
+  --filter-active-bg: var(--primary);
+  --filter-active-color: #fff;
+  --footer-color: #888;
 }
 
 body.dark-mode {
@@ -20,10 +30,20 @@ body.dark-mode {
   --text-muted: #aaaaaa;
   --primary: #2ecc71;
   --primary-dark: #27ae60;
+  --primary-light: #1a3a2a;
   --border-color: #333333;
   --card-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
   --btn-theme-bg: #2d3748;
   --btn-theme-color: #f7fafc;
+  --project-bg: #252525;
+  --project-hover-shadow: 0 8px 30px rgba(46, 204, 113, 0.2);
+  --tag-bg: #1a3a2a;
+  --tag-color: #2ecc71;
+  --skill-bar-bg: #333;
+  --filter-bg: transparent;
+  --filter-active-bg: var(--primary);
+  --filter-active-color: #111;
+  --footer-color: #666;
 }
 
 *,
@@ -148,4 +168,163 @@ body {
 
 .btn-contact:hover {
   background: var(--primary-dark);
+}
+
+/* ── Habilidades con barras animadas ── */
+.skills-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.skill-name {
+  font-weight: 600;
+}
+
+.skill-pct {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.skill-bar {
+  height: 10px;
+  background: var(--skill-bar-bg);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.skill-fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--primary), var(--primary-dark));
+  border-radius: 5px;
+  transition: width 1s ease-out;
+}
+
+/* ── Filtros de proyectos ── */
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.filter-btn {
+  padding: 0.35rem 0.9rem;
+  font-size: 0.82rem;
+  font-family: inherit;
+  font-weight: 600;
+  color: var(--text-main);
+  background: var(--filter-bg);
+  border: 1.5px solid var(--primary);
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  background: var(--primary-light);
+}
+
+.filter-btn.active {
+  background: var(--filter-active-bg);
+  color: var(--filter-active-color);
+  border-color: var(--filter-active-bg);
+}
+
+/* ── Tarjetas de proyectos ── */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.project-card {
+  background: var(--project-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 1.2rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.3s ease;
+  cursor: default;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--project-hover-shadow);
+}
+
+.project-card.hidden {
+  display: none;
+}
+
+.project-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+  color: var(--primary-dark);
+}
+
+.project-card p {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--tag-color);
+  background: var(--tag-bg);
+  border-radius: 4px;
+  letter-spacing: 0.02em;
+}
+
+/* ── Footer ── */
+.cv-footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--footer-color);
+}
+
+.cv-footer code {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .cv-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
 }
