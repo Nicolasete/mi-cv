@@ -3,42 +3,70 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi CV — Plantilla</title>
+  <title>Nicolás Abadía — CV · Vice City VI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
+  <div class="vice-skyline" aria-hidden="true"></div>
+  <div id="gta-toast" class="gta-toast" role="status" aria-live="polite"></div>
+
   <main class="cv">
     <div class="cv-top-bar">
-      <button id="pdf-download" class="btn-pdf" type="button" aria-label="Descargar CV en PDF">
-        📄 Descargar PDF
-      </button>
-      <button id="theme-toggle" class="btn-theme" type="button" aria-label="Cambiar modo oscuro/claro">
-        🌙 Modo oscuro
-      </button>
+      <div class="gta-hud">
+        <span class="gta-logo-badge" title="Grand Theft Code VI">VI</span>
+        <div class="wanted-stars" id="wanted-stars" title="Haz clic para cambiar tu nivel de búsqueda">
+          <button type="button" class="star active" data-star="1" aria-label="1 estrella">★</button>
+          <button type="button" class="star active" data-star="2" aria-label="2 estrellas">★</button>
+          <button type="button" class="star" data-star="3" aria-label="3 estrellas">★</button>
+          <button type="button" class="star" data-star="4" aria-label="4 estrellas">★</button>
+          <button type="button" class="star" data-star="5" aria-label="5 estrellas">★</button>
+        </div>
+        <span class="hud-cash" id="hud-cash">$ 13,370</span>
+      </div>
+
+      <div class="top-actions">
+        <button id="pdf-download" class="btn-pdf" type="button" aria-label="Descargar CV en PDF">
+          📄 Descargar PDF
+        </button>
+        <button id="theme-toggle" class="btn-theme" type="button" aria-label="Cambiar modo Vice Night / Vice Sunset">
+          🌙 Vice Night
+        </button>
+      </div>
     </div>
+
     <header class="cv-header">
-      <img
-        class="cv-photo"
-        src="img/profile.jpg"
-        alt="Foto de perfil"
-        width="140"
-        height="140"
-      >
+      <div class="photo-frame">
+        <img
+          class="cv-photo"
+          src="img/profile.jpg"
+          alt="Foto de perfil"
+          width="140"
+          height="140"
+        >
+        <span class="status-pill">ONLINE · LEONIDA</span>
+      </div>
       <div class="cv-intro">
+        <span class="vice-eyebrow">🌴 BIENVENIDO A VICE CODE · UPNA</span>
         <h1>Nicolás Abadía</h1>
         <p class="cv-role">Estudiante de Ingeniería Informática · UPNA</p>
         <p class="cv-bio">
           Estudiante apasionado por las nuevas tecnologías, el desarrollo y
-          el futuro.
+          el futuro. Listo para la próxima gran misión.
         </p>
-        <a class="btn-contact" href="mailto:tu.usuario@e.unavarra.es">
-          Contactame
-        </a>
+        <div class="header-actions">
+          <a class="btn-contact" href="mailto:tu.usuario@e.unavarra.es">
+            📲 Contactar (iFruit)
+          </a>
+          <span class="hud-mission">🎯 Misión activa: Full-Stack Dev</span>
+        </div>
       </div>
     </header>
 
     <section class="cv-section">
-      <h2>Formación y Trayectoria</h2>
+      <h2>Misiones &amp; Formación</h2>
       <div class="timeline">
         <div class="timeline-item" data-aos>
           <div class="timeline-dot">🎓</div>
@@ -60,7 +88,7 @@
           <div class="timeline-dot">📜</div>
           <div class="timeline-content">
             <span class="timeline-date">2025</span>
-            <h3>Certificación Git & GitHub</h3>
+            <h3>Certificación Git &amp; GitHub</h3>
             <p>Curso avanzado de control de versiones, ramas, integración continua y colaboración en equipos.</p>
           </div>
         </div>
@@ -76,7 +104,7 @@
     </section>
 
     <section class="cv-section">
-      <h2>Habilidades</h2>
+      <h2>Stats del Personaje</h2>
       <div class="skills-grid">
         <div class="skill" data-level="90">
           <div class="skill-info">
@@ -124,7 +152,7 @@
     </section>
 
     <section class="cv-section">
-      <h2>Proyectos</h2>
+      <h2>Golpes &amp; Proyectos</h2>
       <div class="project-filters">
         <button class="filter-btn active" data-filter="all">Todos</button>
         <button class="filter-btn" data-filter="web">Web</button>
@@ -133,9 +161,9 @@
       </div>
       <div class="projects-grid">
         <article class="project-card" data-tags="web">
-          <div class="project-icon">🌐</div>
+          <div class="project-icon">🌴</div>
           <h3>CV Personal</h3>
-          <p>Página web personal con modo oscuro, barras de habilidades animadas y diseño responsive.</p>
+          <p>Página web personal con estética Vice City, barras de stats animadas y diseño responsive.</p>
           <div class="project-tags">
             <span class="tag">HTML</span>
             <span class="tag">CSS</span>
@@ -174,34 +202,34 @@
     </section>
 
     <section class="cv-section">
-      <h2>Terminal Interactivo</h2>
-      <p class="terminal-hint">Escribe <code>help</code> para ver los comandos disponibles</p>
+      <h2>ViceNet // Terminal</h2>
+      <p class="terminal-hint">Escribe <code>help</code> para ver comandos o prueba trucos como <code>hesoyam</code> y <code>wanted</code></p>
       <div class="terminal">
         <div class="terminal-header">
           <span class="terminal-dot red"></span>
           <span class="terminal-dot yellow"></span>
           <span class="terminal-dot green"></span>
-          <span class="terminal-title">nicolas@cv ~ $</span>
+          <span class="terminal-title">nicolas@vice-city ~ $</span>
         </div>
         <div class="terminal-body" id="terminal-output">
           <div class="terminal-line">
-            <span class="terminal-prompt">visitor@nicolas-cv:~$</span>
-            <span class="terminal-text">Bienvenido al CV interactivo de Nicolás 👋</span>
+            <span class="terminal-prompt">vice@leonida:~$</span>
+            <span class="terminal-text">Bienvenido a ViceNet OS v6.0 — Perfil de Nicolás Abadía 🌴</span>
           </div>
           <div class="terminal-line">
-            <span class="terminal-prompt">visitor@nicolas-cv:~$</span>
-            <span class="terminal-text">Escribe "help" para comenzar...</span>
+            <span class="terminal-prompt">vice@leonida:~$</span>
+            <span class="terminal-text">Escribe "help" para ver los comandos disponibles...</span>
           </div>
         </div>
         <div class="terminal-input-row">
-          <span class="terminal-prompt">visitor@nicolas-cv:~$</span>
-          <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false" placeholder="Escribe un comando...">
+          <span class="terminal-prompt">vice@leonida:~$</span>
+          <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false" placeholder="Escribe un comando o truco...">
         </div>
       </div>
     </section>
 
     <footer class="cv-footer">
-      <p>Hecho con ❤️ y mucho <code>git commit</code></p>
+      <p>🌴 Leonida · Pamplona · Hecho con neón y mucho <code>git commit</code></p>
     </footer>
   </main>
   <script src="js/main.js"></script>
